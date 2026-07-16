@@ -1,0 +1,527 @@
+You are a senior UI/UX designer and world-class full-stack developer.
+
+Transform my current real estate landing page into a premium, enterprise-grade real estate platform that feels like a $500,000 custom website.
+
+Keep the existing visual style, spacing, typography, color palette, and premium minimal aesthetic, but redesign every section with more polished layouts, better UX, modern interactions, and realistic content.
+
+━━━━━━━━━━━━━━━━━━━━━━
+DESIGN STYLE
+━━━━━━━━━━━━━━━━━━━━━━
+
+• Apple-level clean UI
+• Premium minimal
+• Luxury real estate feeling
+• Modern cards
+• Large rounded corners
+• Glassmorphism
+• Soft shadows
+• Smooth gradients
+• Beautiful spacing
+• Large typography
+• Excellent mobile experience
+• Professional animation
+• Fully responsive
+
+━━━━━━━━━━━━━━━━━━━━━━
+UPGRADE EXISTING SECTIONS
+━━━━━━━━━━━━━━━━━━━━━━
+
+Improve every existing section.
+
+Navbar
+Hero
+Search
+Statistics
+Featured Section
+Properties
+Map
+Testimonials
+FAQ
+CTA
+Footer
+
+Add premium animations.
+
+Hover effects
+
+Image zoom
+
+Card lift
+
+Smooth reveal
+
+Parallax
+
+Counters
+
+Loading states
+
+Micro interactions
+
+Sticky navbar
+
+Mega menu
+
+━━━━━━━━━━━━━━━━━━━━━━
+CREATE NEW PAGES
+━━━━━━━━━━━━━━━━━━━━━━
+
+1. About Us
+
+Include
+
+• Company Story
+
+• Mission
+
+• Vision
+
+• Core Values
+
+• Awards
+
+• Company Timeline
+
+• Leadership
+
+• Team Members
+
+• Why Choose Us
+
+• Statistics
+
+• CTA
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+2. All Properties Page
+
+Include
+
+Advanced Filters
+
+Location
+
+Price Range
+
+Bedrooms
+
+Bathrooms
+
+Area
+
+Property Type
+
+Status
+
+Amenities
+
+Sort By
+
+Map View
+
+Grid View
+
+List View
+
+Pagination
+
+Search
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+3. Property Details Page
+
+Large Image Gallery
+
+Fullscreen Slider
+
+360° Tour
+
+Video Tour
+
+Floor Plan
+
+Property Overview
+
+Description
+
+Amenities
+
+Nearby Places
+
+Google Map
+
+Agent Card
+
+Mortgage Calculator
+
+EMI Calculator
+
+Schedule Visit Form
+
+Book Property
+
+Download Brochure
+
+Share
+
+Wishlist
+
+Compare
+
+Related Properties
+
+Reviews
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+4. Agent Listing
+
+Agent Cards
+
+Experience
+
+Rating
+
+Properties Sold
+
+Social Links
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+5. Single Agent Page
+
+Biography
+
+Certificates
+
+Experience
+
+Contact Form
+
+Listings
+
+Reviews
+
+Achievements
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+6. Services Page
+
+Buying
+
+Selling
+
+Renting
+
+Investment
+
+Interior Design
+
+Legal Support
+
+Property Management
+
+Consultancy
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+7. Blog Page
+
+Modern Blog Grid
+
+Featured Articles
+
+Categories
+
+Tags
+
+Search
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+8. Single Blog
+
+Hero
+
+Author
+
+Reading Time
+
+Table of Contents
+
+Content
+
+Images
+
+Related Articles
+
+Comments
+
+Newsletter
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+9. Contact Page
+
+Premium Contact Form
+
+Interactive Map
+
+Office Locations
+
+Phone
+
+Email
+
+Business Hours
+
+FAQ
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+10. Gallery
+
+Image Gallery
+
+Video Gallery
+
+Virtual Tours
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+11. Careers
+
+Open Positions
+
+Benefits
+
+Application Form
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+12. Testimonials
+
+Video Reviews
+
+Ratings
+
+Success Stories
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+13. Pricing
+
+Packages
+
+Enterprise Plans
+
+Comparison Table
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+14. Authentication
+
+Login
+
+Register
+
+Forgot Password
+
+Reset Password
+
+Email Verification
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+15. Dashboard
+
+Profile
+
+Wishlist
+
+Bookings
+
+Messages
+
+Notifications
+
+Saved Properties
+
+Recently Viewed
+
+Invoices
+
+Settings
+
+━━━━━━━━━━━━━━━━━━━━━━
+
+16. Legal Pages
+
+Privacy Policy
+
+Terms
+
+Cookies
+
+404
+
+Maintenance
+
+━━━━━━━━━━━━━━━━━━━━━━
+ADD PREMIUM HOME SECTIONS
+━━━━━━━━━━━━━━━━━━━━━━
+
+Featured Cities
+
+Featured Developers
+
+Popular Locations
+
+Luxury Collection
+
+Commercial Properties
+
+Latest Listings
+
+Recent Sales
+
+Featured Agents
+
+Partner Brands
+
+Awards
+
+Why Choose Us
+
+How It Works
+
+Investment Opportunities
+
+Property Categories
+
+Interactive Map
+
+Virtual Tours
+
+Video Showcase
+
+Latest Blogs
+
+Newsletter
+
+Instagram Feed
+
+Download App
+
+FAQ
+
+━━━━━━━━━━━━━━━━━━━━━━
+ADVANCED FEATURES
+━━━━━━━━━━━━━━━━━━━━━━
+
+Wishlist
+
+Property Compare
+
+Advanced Search
+
+Voice Search
+
+AI Property Recommendation
+
+Mortgage Calculator
+
+EMI Calculator
+
+Currency Switcher
+
+Language Switcher
+
+Dark Mode
+
+Property Sharing
+
+Live Chat
+
+Appointment Booking
+
+Recently Viewed
+
+Favorite Agents
+
+Notifications
+
+Image Lazy Loading
+
+Skeleton Loader
+
+SEO Optimized
+
+Accessibility
+
+Fast Performance
+
+PWA Ready
+
+━━━━━━━━━━━━━━━━━━━━━━
+ANIMATIONS
+━━━━━━━━━━━━━━━━━━━━━━
+
+GSAP
+
+Scroll Reveal
+
+Parallax
+
+Image Zoom
+
+Button Ripple
+
+Card Hover
+
+Floating Elements
+
+Smooth Page Transition
+
+Loading Screen
+
+Cursor Animation
+
+Counters
+
+Text Reveal
+
+━━━━━━━━━━━━━━━━━━━━━━
+TECH STACK
+━━━━━━━━━━━━━━━━━━━━━━
+
+HTML5
+
+Tailwind CSS
+
+JavaScript
+
+Framer Motion / GSAP
+
+Swiper.js
+
+AOS
+
+Lenis Smooth Scroll
+
+Responsive Design
+
+SEO Friendly
+
+Performance Optimized
+
+━━━━━━━━━━━━━━━━━━━━━━
+FINAL GOAL
+━━━━━━━━━━━━━━━━━━━━━━
+
+The final result must look better than the websites of Sotheby's Realty, Zillow, Realtor.com, and other luxury real estate brands.
+
+The UI should feel like a premium international product worth $500,000+, with pixel-perfect spacing, world-class UX, stunning animations, beautiful typography, and a highly polished, production-ready experience.

@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "HouseMarket"
+version = "1.0.0"
+id = "artifacts/house-market"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22140
+
+[services.development]
+run = "pnpm --filter @workspace/house-market run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/house-market", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/house-market/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22140"
+BASE_PATH = "/"
