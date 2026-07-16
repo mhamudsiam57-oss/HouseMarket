@@ -24,7 +24,7 @@ const luxuryProperties = [
 
 export default function LuxuryCollection() {
   return (
-    <section id="luxury" className="py-32 px-4 sm:px-6 md:px-12 max-w-[1440px] mx-auto">
+    <section id="luxury" className="py-16 md:py-32 px-4 sm:px-6 md:px-12 max-w-[1440px] mx-auto">
       <div className="text-center mb-20">
         <span className="inline-block py-2 px-4 rounded-full bg-gray-100 text-gray-900 font-bold text-sm mb-6 uppercase tracking-wider">
           <span className="text-[#c9a84c] mr-2">✦</span> The Signature Series
@@ -43,7 +43,7 @@ export default function LuxuryCollection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: i * 0.2 }}
-            className="group relative h-[600px] rounded-[2.5rem] overflow-hidden cursor-pointer"
+            className="group relative h-[260px] sm:h-[380px] lg:h-[600px] rounded-[2rem] lg:rounded-[2.5rem] overflow-hidden cursor-pointer"
           >
             <img 
               src={prop.image} 
@@ -52,9 +52,9 @@ export default function LuxuryCollection() {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-500" />
             
-            <div className="absolute bottom-10 left-10 right-10 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
-              <h3 className="text-3xl font-bold text-white mb-2">{prop.title}</h3>
-              <p className="text-[#c9a84c] text-2xl font-black">{prop.price}</p>
+            <div className="absolute bottom-6 left-6 right-6 lg:bottom-10 lg:left-10 lg:right-10 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+              <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-white mb-1 lg:mb-2">{prop.title}</h3>
+              <p className="text-[#c9a84c] text-lg sm:text-xl lg:text-2xl font-black">{prop.price}</p>
             </div>
             
             <div className="absolute top-8 right-8 w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 border border-white/30">

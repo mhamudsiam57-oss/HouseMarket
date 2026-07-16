@@ -41,7 +41,7 @@ export default function Stats() {
   return (
     <section id="stats" className="py-24 bg-[#111111] text-white">
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-12">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 divide-x divide-white/10">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-0">
           {statItems.map((stat, index) => (
             <motion.div
               key={stat.label}
@@ -49,7 +49,7 @@ export default function Stats() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
-              className={`flex flex-col items-center text-center ${index !== 0 ? 'pl-8 md:pl-12' : ''}`}
+              className={`flex flex-col items-center text-center py-4 md:py-0 ${index !== 0 ? 'md:border-l md:border-white/10 md:pl-12' : ''}`}
             >
               <div className="text-5xl md:text-6xl font-black text-[#c9a84c] mb-2 tracking-tighter">
                 <AnimatedNumber value={stat.value} />

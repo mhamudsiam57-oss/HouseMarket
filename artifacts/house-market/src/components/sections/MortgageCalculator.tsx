@@ -17,7 +17,7 @@ export default function MortgageCalculator() {
     (Math.pow(1 + monthlyRate, numPayments) - 1);
 
   return (
-    <section id="calculator" className="py-32 px-4 sm:px-6 md:px-12 bg-white">
+    <section id="calculator" className="py-16 md:py-32 px-4 sm:px-6 md:px-12 bg-white">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-black mb-4 tracking-tight">Estimate Your Monthly Payment</h2>

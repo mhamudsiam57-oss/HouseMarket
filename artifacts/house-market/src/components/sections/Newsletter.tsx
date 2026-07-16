@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function Newsletter() {
   return (
-    <section className="relative py-32 bg-[#111] overflow-hidden">
+    <section className="relative py-16 md:py-32 bg-[#111] overflow-hidden">
       <div className="absolute inset-0 opacity-10" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '32px 32px' }}></div>
       
       <div className="relative max-w-4xl mx-auto px-4 text-center z-10">
